@@ -1,72 +1,57 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-@keyframes headerStart {
-    0% {background-size: 200%;}
-    25% {background-size: 200%;}
-    100% {background-size: 100%;}
-}
-@keyframes mainStart {
-    0% {row-gap: 5rem; opacity: 0%; /*background: #111;*/}
-    25% {row-gap: 5rem; opacity: 25%; /*background: #111;*/}
-    100% {row-gap: 0.75rem; opacity: 100%; /*background: #000;*/}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: grid;
+    padding: 0 min(4rem, 5%);
+    gap: 1rem;
+    background: #1d263b;
+    color: papayawhip;
+    --page-color: #444444;
 }
 
-html{height: 100%;}
-body{
-    padding: 0;
-    margin: 0;
-    min-height: 100%;
-    font-family: "Roboto", sans-serif;
-    background: #000;
-    color: #fff;
-    display: grid;
-    grid-template: auto 1fr auto/1fr;
-}
-header{
+#MatrixRain{    --page-color: #00d17d;}
+#ExpandingColor{--page-color: #ee2288;}
+#BinaryClock{   --page-color: #000000;}
+#RussPage{      --page-color: #CB061D;}
+#Spooky{        --page-color: #d17e19;}
+#Internetturet{ --page-color: #094db2;}
+#SpinningThings{--page-color: #005555;}
+#Pipes{         --page-color: #3d49ee;}
+#Haxor{         --page-color: #6ac44b;}
+
+#BinaryClock:hover{color: white;}
+
+header {
     display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 5rem;
-    background: #000;
-    background-image: url(../images/Header.svg) ;
-    background-size: cover;
-    animation-name: headerStart;
-    animation-duration: 0.75s;
-    background-position: 50%;
+    gap: 2rem;
+    align-items: baseline;
 }
-header h1{
-    font-weight: 700;
-    text-align: center;
-    color: #fff;
-}
-/* header h1{filter: drop-shadow(0 0 0.25rem #111);} */
-main{
-    padding: 1rem;
-    width: fit-content;
-    justify-self: center;
+
+h1{margin: 1.5rem 0 0 0}
+
+a {color: white;}
+a:hover{color: #aaa}
+
+main > :first-child {margin-top:0;}
+
+nav{
     display: flex;
     flex-direction: column;
-    align-items: left;
-    row-gap: 0.75rem;
-    animation-name: mainStart;
-    animation-duration: 0.75s;
+    gap: 0.5rem;
+    width: fit-content;
 }
-main h2{
-    margin: 0;
-    font-size: 2rem;
-    font-weight: 400;
+nav a{
+    text-decoration: none;
+    color: #444444;
+    background: papayawhip;
+    padding: 0.5rem 1rem;
+    border-radius: 5rem;
+    font-size: 1.25rem;
+    display: flex;
+    gap: 0.5rem;
+    box-shadow: 2px 4px 20px #000000 ;
 }
-a{color: #fff;}
-
-div{
-    padding: 20px;
+nav a:hover{
+    background: var(--page-color);
+    color: #fff;
 }
-
-#MatrixRain:hover{color: #00d17d;}
-#ExpandingColor:hover{color: #ee2288;}
-#BinaryClock:hover{color: #000; background: white;}
-#RussPage:hover{color: #CB061D}
-#Spooky:hover{color: #d17e19;}
-#Internetturet:hover{color: #094db2}
-#SpinningThings:hover{color: #055}
-#Pipes:hover{color: #3d49ee}
-#Haxor:hover{color: #6ac44b}
+nav a::before{content: "/";}
